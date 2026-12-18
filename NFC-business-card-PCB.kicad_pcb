@@ -2862,7 +2862,7 @@
 	)
 	(via
 		(at 131.3 55.75)
-		(size 9)
+		(size 7)
 		(drill 5)
 		(layers "F.Cu" "B.Cu")
 		(net "")
